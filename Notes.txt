@@ -1,0 +1,15 @@
+Link del video: https://www.youtube.com/watch?v=y7kvxIQQxtQ
+Minuto:  24:50
+
+#BACKEND
+
+Para poder inicializar el proyecto es con el comando
+
+npm run build
+
+para ejecutar el nodemon es:
+
+#con este se inicia la ejecucion tanto back como front
+npm run dev
+
+Se utiliza clerk para las cuentas y neon
