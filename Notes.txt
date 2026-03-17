@@ -1,5 +1,5 @@
 Link del video: https://www.youtube.com/watch?v=y7kvxIQQxtQ
-Minuto:  24:50
+Minuto:  1:07
 
 #BACKEND
 
@@ -12,4 +12,12 @@ para ejecutar el nodemon es:
 #con este se inicia la ejecucion tanto back como front
 npm run dev
 
-Se utiliza clerk para las cuentas y neon
+Se utiliza clerk para las cuentas y neon para la base de datos
+https://dashboard.clerk.com/sign-in?redirect_url=https%3A%2F%2Fclerk.com%2F&sign_in_force_redirect_url=https%3A%2F%2Fdashboard.clerk.com%2F&sign_up_force_redirect_url=https%3A%2F%2Fdashboard.clerk.com%2Fprepare-account%3Fsigned_up%3Dtrue
+
+Estamos usando una base Postgress SQL, la documentacion esta en drizzle
+https://console.neon.tech/app/org-falling-term-53670324/projects
+
+
+------
+coderabbit - Nos ayuda a seguir buenas practicas y debuggear
